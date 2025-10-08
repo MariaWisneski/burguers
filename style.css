@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    margin: 0;
+    padding: 0;
+    color: #5a2a00;
+    text-align: center;
+}
+
+#ours {
+    margin-top: 20px;
+}
+
+header {
+    background-color: #ffdab9;
+    padding: 30px;
+}
+
+.produtos img {
+    width: 200px;
+    margin: 15px;
+    height: 250px;
+    border-radius: 10px;
+}
+
+.contato a {
+    display: inline-block;
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: #8b4513;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+
+}
+
+footer {
+    background-color: #deb887;
+    padding: 10px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.products p {
+    margin-top: 3px;
+}
